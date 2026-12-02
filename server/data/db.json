@@ -1,0 +1,73 @@
+{
+  "users": [
+    {
+      "id": "usr_1795876118129",
+      "name": "Ramesh Patel",
+      "email": "ramesh@khedut.in",
+      "phone": "9876543210",
+      "password": "newFarmerPassword123",
+      "state": "Gujarat",
+      "district": "Rajkot",
+      "primaryCrops": [
+        "Cotton",
+        "Groundnut"
+      ],
+      "createdAt": "2026-11-28T14:28:38.130Z",
+      "updatedAt": "2026-11-28T14:28:38.156Z"
+    },
+    {
+      "id": "usr_1796100901958",
+      "name": "Purav raval",
+      "email": "",
+      "phone": "9712127996",
+      "password": "Poorav4444",
+      "state": "Gujarat",
+      "district": "General",
+      "primaryCrops": [
+        "Cotton",
+        "Groundnut"
+      ],
+      "createdAt": "2026-12-01T04:55:01.959Z"
+    }
+  ],
+  "farmProfiles": [],
+  "savedAdvice": [],
+  "feedback": [],
+  "customMandiPrices": [
+    {
+      "id": "mandi_custom_1791955326119",
+      "commodity": "Cumin (Jeera)",
+      "variety": "Special Quality",
+      "mandi": "Gondal APMC",
+      "district": "Rajkot",
+      "state": "Gujarat",
+      "minPrice": 26000,
+      "maxPrice": 30500,
+      "modalPrice": 28400,
+      "arrivals": "400 Bags",
+      "trend": "up",
+      "arrivalDate": "2026-10-14",
+      "unit": "₹ / Quintal",
+      "source": "APMC Market Intelligence / Admin Verified",
+      "lastVerified": "2026-10-14"
+    }
+  ],
+  "apiSettings": {
+    "geminiApiKey": "",
+    "defaultModel": "gemini-flash-lite-latest",
+    "temperature": 0.2,
+    "maxTokens": 2048,
+    "systemPromptMode": "Strict ICAR Grounding"
+  },
+  "activeAdvisory": {
+    "title": "October Transition Advisory (Kharif Harvesting & Rabi Sowing)",
+    "summary": "Seasonal conditions are optimal for cotton picking in dry afternoon hours. Sundry harvested groundnut below 9% moisture. Initiate pre-sowing irrigation (Palewa) for timely wheat and mustard sowing.",
+    "broadcastDate": "2026-10-14",
+    "status": "Active"
+  },
+  "adminCredentials": {
+    "username": "admin",
+    "password": "admin@123",
+    "updatedAt": "2026-10-21T04:35:32.974Z"
+  }
+}
